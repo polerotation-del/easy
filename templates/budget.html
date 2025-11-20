@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+  <h2>Budget Control Mode</h2>
+  <p>Set per-category budgets. We’ll prioritize products near your limits.</p>
+  <div class="form">
+    <form method="post">
+      <label>Category</label>
+      <select name="category" required>
+        
+        <option value="mobile">Mobile</option>
+        <option value="laptop">Laptop</option>
+        <option value="Tshirt">Tshirt</option>
+        <option value="tv">TV</option>
+        <option value="watch">Watch</option>
+        <option value="yoga mat">yoga mat</option>
+        <option value="lunch box">lunch box</option>
+        <option value="blazer">blazer</option>
+        <option value="jacket">jacket</option>
+        <option value="earbuds">jacket</option>
+        
+      </select>
+      <label>Amount (₹)</label>
+      <input type="number" name="amount" min="100" required />
+      <button class="btn primary" type="submit">Save budget</button>
+    </form>
+  </div>
+
+  <h3>Current Budgets</h3>
+  {% if user.budgets %}
+    <ul>
+      {% for k,v in user.budgets.items() %}
+      <li><span class="badge">{{ k }}</span> ₹{{ v }}</li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No budgets set yet.</p>
+  {% endif %}
+
+  <h3>Last Prices by Category</h3>
+  {% if user.price_prefs %}
+    <ul>
+      {% for k,v in user.price_prefs.items() %}
+      <li><span class="badge">{{ k }}</span> ~ ₹{{ v }}</li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No purchase history yet.</p>
+  {% endif %}
+</div>
+{% endblock %}

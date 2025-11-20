@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Login / Sign up - Easyship</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <style>
+    /* Small auth toggle styles */
+    .auth { display:flex; align-items:center; justify-content:center; min-height:80vh; }
+    .auth-card { width: 760px; max-width: 95%; background: white; border-radius: 12px; padding: 28px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+    .auth-toggle { display:flex; gap:8px; margin-bottom: 18px; }
+    .toggle-btn { flex:1; padding:10px 14px; border-radius:8px; cursor:pointer; text-align:center; font-weight:600; }
+    .toggle-btn.active { background: linear-gradient(90deg,#2874f0,#1e64d6); color:white; }
+    .auth-forms { display:flex; gap:20px; }
+    .form-pane { flex:1; }
+    .hidden { display:none !important; }
+    .small-note { color:#718096; font-size:14px; }
+  </style>
+</head>
+<body class="auth">
+  <!-- Flash messages -->
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div style="position: fixed; top: 20px; right: 20px; z-index: 1000; max-width: 400px;">
+        {% for cat, msg in messages %}
+          <div class="alert {{ 'success' if cat == 'ok' else cat }}" style="margin-bottom: 12px; backdrop-filter: blur(20px);">
+            <span style="margin-right: 12px;">
+              {% if cat == 'success' or cat == 'ok' %}{% endif %}
+              {% if cat == 'danger' or cat == 'error' %}{% endif %}
+              {% if cat == 'warning' %}{% endif %}
+              {% if cat == 'info' %}ℹ{% endif %}
+            </span>
+            {{ msg }}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  <div class="auth-card">
+    <div class="auth-toggle" role="tablist" aria-label="Authentication toggle">
+      <div id="btn-login" class="toggle-btn">Login</div>
+      <div id="btn-signup" class="toggle-btn">Sign up</div>
+    </div>
+
+    <div class="auth-forms">
+      <div id="pane-login" class="form-pane">
+        <div style="text-align: center; margin-bottom: 20px;">
+          <div style="font-size: 3rem; margin-bottom: 8px;">🚀</div>
+          <h3 style="margin:0;">Welcome Back!</h3>
+          <p class="small-note">Sign in to continue your amazing shopping journey</p>
+        </div>
+        <form method="POST" action="{{ url_for('login') }}">
+          <label style="display:block; font-weight:600; margin-bottom:6px;">Username</label>
+          <input name="username" required style="width:100%; padding:12px 14px; margin-bottom:12px; border-radius:8px; border:1px solid #e6e6e6;">
+          <label style="display:block; font-weight:600; margin-bottom:6px;">Password</label>
+          <input type="password" name="password" required style="width:100%; padding:12px 14px; margin-bottom:16px; border-radius:8px; border:1px solid #e6e6e6;">
+          <button class="btn primary" type="submit" style="width:100%; padding:12px 14px;">Sign In</button>
+        </form>
+      </div>
+
+      <div id="pane-signup" class="form-pane">
+        <div style="text-align: center; margin-bottom: 20px;">
+          <div style="font-size: 3rem; margin-bottom: 8px;">🎉</div>
+          <h3 style="margin:0;">Join Easyship!</h3>
+          <p class="small-note">Create your account for a personalized shopping experience</p>
+        </div>
+        <form method="POST" action="{{ url_for('signup') }}">
+          <label style="display:block; font-weight:600; margin-bottom:6px;">Username</label>
+          <input name="username" required style="width:100%; padding:12px 14px; margin-bottom:12px; border-radius:8px; border:1px solid #e6e6e6;">
+          <label style="display:block; font-weight:600; margin-bottom:6px;">Email (optional)</label>
+          <input type="email" name="email" style="width:100%; padding:12px 14px; margin-bottom:12px; border-radius:8px; border:1px solid #e6e6e6;">
+          <label style="display:block; font-weight:600; margin-bottom:6px;">Password</label>
+          <input type="password" name="password" required style="width:100%; padding:12px 14px; margin-bottom:16px; border-radius:8px; border:1px solid #e6e6e6;">
+          <button class="btn primary" type="submit" style="width:100%; padding:12px 14px;">Create Account</button>
+        </form>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:18px;">
+      <a href="/" style="color:#718096; font-size:14px;">← Back to Home</a>
+    </div>
+  </div>
+
+  <script>
+    // Toggle logic
+    const btnLogin = document.getElementById('btn-login');
+    const btnSignup = document.getElementById('btn-signup');
+    const paneLogin = document.getElementById('pane-login');
+    const paneSignup = document.getElementById('pane-signup');
+
+    function showPane(which){
+      if(which === 'login'){
+        paneLogin.classList.remove('hidden');
+        paneSignup.classList.add('hidden');
+        btnLogin.classList.add('active');
+        btnSignup.classList.remove('active');
+      } else {
+        paneSignup.classList.remove('hidden');
+        paneLogin.classList.add('hidden');
+        btnSignup.classList.add('active');
+        btnLogin.classList.remove('active');
+      }
+    }
+
+    btnLogin.addEventListener('click', ()=> showPane('login'));
+    btnSignup.addEventListener('click', ()=> showPane('signup'));
+
+    // Initialize based on server-provided context
+    {% if active == 'signup' %}
+      showPane('signup');
+    {% else %}
+      showPane('login');
+    {% endif %}
+  </script>
+</body>
+</html>

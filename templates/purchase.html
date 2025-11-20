@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container" style="max-width:600px;margin:40px auto;">
+  <div class="card" style="padding:32px 32px 24px 32px;background:linear-gradient(135deg,#f7fafc 60%,#e0e7ff 100%);border-radius:18px;box-shadow:0 8px 32px rgba(60,60,120,0.08);margin-bottom:32px;">
+    <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;">
+      <span style="font-size:40px;"></span>
+      <h2 style="margin:0;font-size:2rem;font-weight:700;color:#2563eb">Purchase Summary</h2>
+    </div>
+    {% if items %}
+      {% for row in items %}
+        <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;">
+          <img src="{{ row.product.image }}" alt="{{ row.product.name }}" style="width:70px;height:70px;border-radius:10px;border:1px solid #e5e7eb;background:#fff;object-fit:cover">
+          <div style="flex:1">
+            <div style="font-size:1.1rem;font-weight:600;color:#1e293b">{{ row.product.name }}</div>
+            <div style="color:#64748b;font-size:0.95rem">Brand: {{ row.product.brand }}</div>
+            <div style="color:#64748b;font-size:0.95rem">Qty: {{ row.qty }}</div>
+            <div style="font-size:1.1rem;font-weight:700;color:#2563eb">Paid: ₹{{ row.price }}</div>
+          </div>
+        </div>
+      {% endfor %}
+    {% else %}
+      <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px;">
+        <img src="{{ product.image }}" alt="{{ product.name }}" style="width:70px;height:70px;border-radius:10px;border:1px solid #e5e7eb;background:#fff;object-fit:cover">
+        <div style="flex:1">
+          <div style="font-size:1.1rem;font-weight:600;color:#1e293b">{{ product.name }}</div>
+          <div style="color:#64748b;font-size:0.95rem">Brand: {{ product.brand }}</div>
+          <div style="color:#64748b;font-size:0.95rem">Qty: {{ qty }}</div>
+          <div style="font-size:1.1rem;font-weight:700;color:#2563eb">Paid: ₹{{ price }}</div>
+        </div>
+      </div>
+    {% endif %}
+    <div style="text-align:center;margin-top:24px;">
+      <span style="font-size:40px;"></span>
+      <h3 style="margin:8px 0 0 0;font-size:1.3rem;color:#059669">Thank you for your purchase!</h3>
+      <p style="color:#64748b;font-size:1rem;margin:8px 0 0 0">This is a demo checkout page. No payment is processed.</p>
+    </div>
+    <a href="{{ url_for('home') }}" class="btn primary" style="width:100%;margin-top:24px;font-size:1.1rem">Return to Home</a>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+  <h2>Search Results for “{{ q }}”</h2>
+  {% if results %}
+    <div class="grid cards">
+      {% for p in results %}
+        <div class="card {% if p.budget_status == 'within' %}within-budget{% elif p.budget_status == 'close' %}near-budget{% endif %}">
+          <img src="{{ p.image }}" alt="{{ p.name }}">
+          <div class="p16">
+            <div>{{ p.name }}</div>
+            <div class="price">₹{{ p.price }}</div>
+            {% if p.budget_status == 'within' %}
+              <div class="budget-badge success">Within Budget</div>
+            {% elif p.budget_status == 'close' %}
+              <div class="budget-badge warning">Near Budget</div>
+            {% endif %}
+            {% if p.savings %}
+              <div class="savings-badge">Save ₹{{ "%.2f"|format(p.savings) }} ({{ "%.0f"|format(p.savings_percent) }}%)</div>
+            {% endif %}
+            <a class="btn" href="{{ url_for('product', pid=p.id) }}">View</a>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>No products found. Try another keyword.</p>
+  {% endif %}
+</div>
+{% endblock %}

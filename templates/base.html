@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>{% block title %}Easyship - Beautiful Shopping Experience{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/banner.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/products.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/footer.css') }}">
+  <script defer src="{{ url_for('static', filename='js/app.js') }}"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="nav">
+    <div class="row container">
+      <a class="brand" href="{{ url_for('home') }}">
+        <span class="logo"><img src="{{ url_for('static', filename='images/logo/logo1.png') }}"></span>
+        <small class="brand-plus">Easyship</small>
+      </a>
+      
+      <form class="search" action="{{ url_for('search') }}">
+        <input name="q" placeholder="Search for products, brands and more" value="{{ request.args.get('q','') }}">
+        <button type="submit">
+          <svg width="20" height="20" viewBox="0 0 17 18" class="" xmlns="http://www.w3.org/2000/svg"><g fill="#2874F1" fill-rule="evenodd"><path d="m11.618 9.897l4.225 4.212c.092.092.101.232.02.313l-1.465 1.46c-.081.081-.221.072-.314-.02l-4.216-4.203"></path><path d="m6.486 10.901c-2.42 0-4.381-1.956-4.381-4.368 0-2.413 1.961-4.369 4.381-4.369 2.42 0 4.381 1.956 4.381 4.369 0 2.413-1.961 4.368-4.381 4.368m0-10.835c-3.582 0-6.486 2.895-6.486 6.467 0 3.572 2.904 6.467 6.486 6.467 3.582 0 6.486-2.895 6.486-6.467 0-3.572-2.904-6.467-6.486-6.467"></path></g></svg>
+        </button>
+      </form>
+      
+      <div class="nav-actions">
+        {% if user %}
+          <div class="nav-item">
+            <a href="{{ url_for('cart') }}" class="nav-link">
+              <svg width="14" height="14" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M15.32 2.405H4.887C3 2.405 2.46.805 2.46.805L2.257.21C2.208.085 2.083 0 1.946 0H.336C.1 0-.064.24.024.46l.644 1.945L3.11 9.767c.047.137.175.23.32.23h8.418l-.493 1.958H3.768l.002.003c-.017 0-.033-.003-.05-.003-1.06 0-1.92.86-1.92 1.92s.86 1.92 1.92 1.92c.99 0 1.805-.75 1.91-1.712l5.55.076c.12.922.91 1.636 1.867 1.636 1.04 0 1.885-.844 1.885-1.885 0-.866-.584-1.593-1.38-1.814l2.423-8.832c.12-.433-.206-.86-.655-.86" fill="#fff"></path></svg>
+              Cart
+            </a>
+          </div>
+          <a class="nav-item nav-user">
+            <span>Hi, {{ user.username }}</span>
+          </a>
+          <a href="{{ url_for('logout') }}" class="nav-item">Logout</a>
+        {% else %}
+          <a href="{{ url_for('login') }}" class="nav-item login-btn">Login</a>
+        {% endif %}
+  <a href="{{ url_for('budget') }}" class="nav-item">Budget Control</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="category-nav">
+    <div class="container">
+      <div class="category-list">
+        <a href="#" class="category-item">
+          <img src="{{ url_for('static', filename='images/blazer/blazer3.png') }}" alt="blazer">
+          <span>blazer</span>
+        </a>
+        <a href="#" class="category-item">
+          <img src="{{ url_for('static', filename='images/mobile/mobile1.png') }}" alt="Mobiles">
+          <span>Mobiles</span>
+        </a>
+        
+        <a href="#" class="category-item">
+          <img src="{{ url_for('static', filename='images/laptop/laptop1.png') }}" alt="Electronics">
+          <span>Electronics</span>
+        </a>
+        <a href="#" class="category-item">
+          <img src="{{ url_for('static', filename='images/shoes/shoes1.png') }}" alt="Fashion">
+          <span>Fashion</span>
+        </a>
+        <a href="#" class="category-item">
+          <img src="{{ url_for('static', filename='images/yoga mat/yoga mat1.png') }}" alt="yoga mat">
+          <span>yoga mat</span>
+        </a>
+        <a href="#" class="category-item">
+          <img src="{{ url_for('static', filename='images/backpack/backpack1.png') }}" alt="Home">
+          <span>Backpack</span>
+        </a>
+        <a href="#" class="category-item">
+          <img src="{{ url_for('static', filename='images/jacket/jacket1.png') }}" alt="jackets">
+          <span>jackets</span>
+        </a>
+        <a href="#" class="category-item">
+          <img src="{{ url_for('static', filename='images/watch/watch1.png') }}" alt="Flights">
+          <span>Watch</span>
+        </a>
+        <a href="#" class="category-item">
+          <img src="{{ url_for('static', filename='images/Tshirt/Tshirt1.png') }}" alt="shirts">
+          <span>Tshirts</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for cat, msg in messages %}
+          <div class="alert {{ 'success' if cat == 'ok' else cat }}">
+            <span style="margin-right: 12px;">
+              {% if cat == 'success' or cat == 'ok' %}{% endif %}
+              {% if cat == 'danger' or cat == 'error' %}{% endif %}
+              {% if cat == 'warning' %}{% endif %}
+              {% if cat == 'info' %}ℹ{% endif %}
+            </span>
+            {{ msg }}
+          </div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+  </div>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="col">
+          <h4>ABOUT</h4>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Stories</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Corporate Information</a></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <h4>GROUP COMPANIES</h4>
+          <ul>
+            <li><a href="#">Diax</a></li>
+            <li><a href="#">Lumbar</a></li>
+            <li><a href="#">backpackyur</a></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <h4>HELP</h4>
+          <ul>
+            <li><a href="#">Payments</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Cancellation & Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <h4>CONSUMER POLICY</h4>
+          <ul>
+            <li><a href="#">Cancellation & Returns</a></li>
+            <li><a href="#">Terms Of Use</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Sitemap</a></li>
+            <li><a href="#">Grievance Redressal</a></li>
+          </ul>
+        </div>
+
+        <div class="col contact">
+          <h4>Mail Us:easyship@epl.com</h4>
+          <address>
+            Easyship Private Limited,<br>
+            Vijaynagar 1st stage,<br>
+            Mysore City, Karnataka State<br>
+            India
+          </address>
+          <div class="social">
+            <a href="#">🔵</a>
+            <a href="#">🐦</a>
+            <a href="#">▶️</a>
+            <a href="#">📷</a>
+          </div>
+        </div>
+
+        <div class="col contact">
+          <h4>Registered Office Address:</h4>
+          <address>
+            Easyship Private Limited,<br>
+            123 Vijaynagar 1st stage,<br>
+            Mysore City, Karnataka State<br>
+            India
+          </address>
+          <div class="gov">
+            <small>CIN : U00000DEMO0000</small><br>
+            <small>Telephone: 000-000-0000</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-row">
+        <div class="left-actions">
+          <a href="{{ url_for('budget') }}">Budget Control</a>
+          <a href="#">Advertise</a>
+          <a href="#">Gift Cards</a>
+          <a href="#">Help Center</a>
+        </div>
+
+        <div class="center-copy">© {{ current_year if current_year is defined else 2025 }} Easyship.com</div>
+
+        <div class="payments">
+          <span class="pay-pill">VISA</span>
+          <span class="pay-pill">Master</span>
+          <span class="pay-pill">Rupay</span>
+          <span class="pay-pill">AMEX</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

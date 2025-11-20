@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="banner-section">
+  <div class="container">
+    <div class="banner-slider">
+      <div class="banner">
+        <div class="banner-content">
+          <div class="banner-title">
+            <h2>Easyship<br>Grand Opening!!</h2>
+            <h3>Bid your price<br>Grab your stuffs!!</h3>
+          </div>
+          <div class="banner-sponsors">
+            <div class="sponsor">
+              <small>Title sponsor</small>
+              <img src="{{ url_for('static', filename='images/mobile/mobile1.png') }}" alt="Samsung">
+            </div>
+            <div class="sponsor">
+              <small>Tech sponsor</small>
+              <img src="{{ url_for('static', filename='images/mobile/mobile1.png') }}" alt="Brand">
+            </div>
+            <div class="discount-badge">
+              <span>10% Instant Discount*</span>
+              <small>on Credit/Debit Cards</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="categories" style="padding-top: 40px;">
+  {% for c in categories %}
+    <section style="margin-bottom: 60px;">
+      <div class="category-header">
+        <h3 style="color: #2d3748; margin: 0; display: flex; align-items: center; gap: 12px;">
+          <span style="font-size: 2rem;">
+            {% if c == 'shoes' %}{% endif %}
+            {% if c == 'mobile' %}{% endif %}
+            {% if c == 'laptop' %}{% endif %}
+            {% if c == 'Tshirt' %}{% endif %}
+            {% if c == 'tv' %}{% endif %}
+            {% if c == 'watch' %}{% endif %}
+            {% if c == 'yoga mat' %}{% endif %}
+            {% if c == 'lunch box' %}{% endif %}
+            {% if c == 'blazer' %}{% endif %}
+            {% if c == 'jacket' %}{% endif %}
+            {% if c == 'earbuds' %}{% endif %}
+            
+
+          </span>
+          {{ c|capitalize }}
+          <a href="{{ url_for('category', cat=c) }}" class="btn" style="margin-left: auto; font-size: 14px;">
+            View All →
+          </a>
+        </h3>
+      </div>
+      
+      <div class="product-slider">
+        <h2 class="section-title">Best deals on smartphones</h2>
+        <div class="product-row">
+          {% for p in cat_map[c] %}
+            <div class="product-card">
+              <a href="{{ url_for('product', pid=p.id) }}" class="product-link">
+                <div class="product-image">
+                  <img src="{{ p.image }}" alt="{{ p.name }}">
+                </div>
+                <div class="product-details">
+                  <h3 class="product-name">{{ p.name }}</h3>
+                  <div class="product-rating">
+                    <span class="rating">{{ p.specs.rating }}</span>
+                    <img src="{{ url_for('static', filename='images/star.png') }}" alt="rating">
+                  </div>
+                  <div class="product-price">
+                    <span class="price">₹{{ p.price }}</span>
+                    <span class="original-price">₹{{ p.price + 5000 }}</span>
+                    <span class="discount">40% off</span>
+                  </div>
+                  <div class="product-brand">{{ p.brand }}</div>
+                </div>
+              </a>
+              <form method="post" action="{{ url_for('buy_now', pid=p.id) }}" class="buy-form">
+                <input type="hidden" name="price" value="{{ p.price }}" />
+                <input type="hidden" name="qty" value="1" />
+                <button class="buy-now" type="submit">
+                  <span>Buy Now</span>
+                </button>
+              </form>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+  {% endfor %}
+</div>
+
+
+  </div>
+</section>
+{% endblock %}

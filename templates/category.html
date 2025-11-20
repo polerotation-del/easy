@@ -1,0 +1,164 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+  <h2>{{ cat|capitalize }}</h2>
+  {% if user %}
+    {% set b = (user.budgets[cat] if user.budgets and user.budgets.get(cat) else None) %}
+    {% set p = (user.price_prefs[cat] if user.price_prefs and user.price_prefs.get(cat) else None) %}
+    {% if b %}
+      <div class="budget-info">
+        <p class="badge budget"> Budget: ₹{{ b }}</p>
+        {% set within_budget = namespace(count=0) %}
+        {% for product in products if product.budget_status == "within" %}
+          {% set within_budget.count = within_budget.count + 1 %}
+        {% endfor %}
+        <p class="badge status">{{ within_budget.count }} items within budget</p>
+      </div>
+    {% endif %}
+    {% if p %}<p class="badge last-price"> Last paid: ₹{{ p }}</p>{% endif %}
+  {% endif %}
+
+  <div class="grid cards">
+    {% for p in products %}
+      <div class="card {% if p.budget_status %}budget-{{ p.budget_status }}{% endif %}">
+        <img src="{{ p.image }}" alt="{{ p.name }}">
+        <div class="p16">
+          <div class="product-name">{{ p.name }}</div>
+          <div class="price-section">
+            <div class="price">₹{{ p.price }}</div>
+            {% if p.budget_status == "within" %}
+              <div class="savings-badge">
+                Save ₹{{ "%.0f"|format(p.savings) }} ({{ "%.0f"|format(p.savings_percent) }}%)
+              </div>
+            {% elif p.budget_status == "close" %}
+              <div class="close-badge">
+                Slightly over budget
+              </div>
+            {% elif p.budget_status == "over" %}
+              <div class="over-badge">
+                Over budget
+              </div>
+            {% endif %}
+          </div>
+          <a class="btn {% if p.budget_status == 'within' %}primary{% endif %}" 
+             href="{{ url_for('product', pid=p.id) }}">
+            {% if p.budget_status == "within" %}
+              Great Deal! View Now
+            {% else %}
+              View
+            {% endif %}
+          </a>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+<style>
+.budget-info {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.badge.budget {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.badge.status {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge.last-price {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.budget-within {
+  border: 2px solid #22c55e;
+}
+
+.budget-close {
+  border: 2px solid #f59e0b;
+}
+
+.budget-over {
+  opacity: 0.7;
+}
+
+.savings-badge {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.close-badge {
+  background: #fef3c7;
+  color: #92400e;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.over-badge {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.price-section {
+  margin: 10px 0;
+}
+
+.product-name {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.btn.primary {
+  background: #22c55e;
+  color: white;
+}
+
+.btn.primary:hover {
+  background: #16a34a;
+}
+</style>
+{% endblock %}

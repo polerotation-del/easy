@@ -1,0 +1,2192 @@
+[
+  {
+    "id": 1,
+    "name": "Shoes Model 1",
+    "category": "shoes",
+    "price": 500,
+    "brand": "Brand 1",
+    "image": "/static/images/shoes/shoes1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 2,
+    "name": "Shoes Model 2",
+    "category": "shoes",
+    "price": 700,
+    "brand": "Brand 2",
+    "image": "/static/images/shoes/shoes2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 3,
+    "name": "Shoes Model 3",
+    "category": "shoes",
+    "price": 900,
+    "brand": "Brand 3",
+    "image": "/static/images/shoes/shoes3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 4,
+    "name": "Shoes Model 4",
+    "category": "shoes",
+    "price": 1100,
+    "brand": "Brand 4",
+    "image": "/static/images/shoes/shoes4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 5,
+    "name": "Shoes Model 5",
+    "category": "shoes",
+    "price": 1300,
+    "brand": "Brand 5",
+    "image": "/static/images/shoes/shoes5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 6,
+    "name": "Shoes Model 6",
+    "category": "shoes",
+    "price": 1500,
+    "brand": "Brand 6",
+    "image": "/static/images/shoes/shoes6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 7,
+    "name": "Shoes Model 7",
+    "category": "shoes",
+    "price": 1700,
+    "brand": "Brand 7",
+    "image": "/static/images/shoes/shoes7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 8,
+    "name": "Shoes Model 8",
+    "category": "shoes",
+    "price": 1900,
+    "brand": "Brand 8",
+    "image": "/static/images/shoes/shoes8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 9,
+    "name": "Shoes Model 9",
+    "category": "shoes",
+    "price": 2100,
+    "brand": "Brand 9",
+    "image": "/static/images/shoes/shoes9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 10,
+    "name": "Shoes Model 10",
+    "category": "shoes",
+    "price": 2300,
+    "brand": "Brand 10",
+    "image": "/static/images/shoes/shoes10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  },
+  {
+    "id": 11,
+    "name": "Mobile Model 1",
+    "category": "mobile",
+    "price": 6000,
+    "brand": "Brand 1",
+    "image": "/static/images/mobile/mobile1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 12,
+    "name": "Mobile Model 2",
+    "category": "mobile",
+    "price": 7000,
+    "brand": "Brand 2",
+    "image": "/static/images/mobile/mobile2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 13,
+    "name": "Mobile Model 3",
+    "category": "mobile",
+    "price": 8000,
+    "brand": "Brand 3",
+    "image": "/static/images/mobile/mobile3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 14,
+    "name": "Mobile Model 4",
+    "category": "mobile",
+    "price": 9000,
+    "brand": "Brand 4",
+    "image": "/static/images/mobile/mobile4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 15,
+    "name": "Mobile Model 5",
+    "category": "mobile",
+    "price": 10000,
+    "brand": "Brand 5",
+    "image": "/static/images/mobile/mobile5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 16,
+    "name": "Mobile Model 6",
+    "category": "mobile",
+    "price": 11000,
+    "brand": "Brand 6",
+    "image": "/static/images/mobile/mobile6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 17,
+    "name": "Mobile Model 7",
+    "category": "mobile",
+    "price": 12000,
+    "brand": "Brand 7",
+    "image": "/static/images/mobile/mobile7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 18,
+    "name": "Mobile Model 8",
+    "category": "mobile",
+    "price": 13000,
+    "brand": "Brand 8",
+    "image": "/static/images/mobile/mobile8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 19,
+    "name": "Mobile Model 9",
+    "category": "mobile",
+    "price": 14000,
+    "brand": "Brand 9",
+    "image": "/static/images/mobile/mobile9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 20,
+    "name": "Mobile Model 10",
+    "category": "mobile",
+    "price": 15000,
+    "brand": "Brand 10",
+    "image": "/static/images/mobile/mobile10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  },
+  {
+    "id": 21,
+    "name": "Laptop Model 1",
+    "category": "laptop",
+    "price": 28000,
+    "brand": "Brand 1",
+    "image": "/static/images/laptop/laptop1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 22,
+    "name": "Laptop Model 2",
+    "category": "laptop",
+    "price": 31000,
+    "brand": "Brand 2",
+    "image": "/static/images/laptop/laptop2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 23,
+    "name": "Laptop Model 3",
+    "category": "laptop",
+    "price": 34000,
+    "brand": "Brand 3",
+    "image": "/static/images/laptop/laptop3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 24,
+    "name": "Laptop Model 4",
+    "category": "laptop",
+    "price": 37000,
+    "brand": "Brand 4",
+    "image": "/static/images/laptop/laptop4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 25,
+    "name": "Laptop Model 5",
+    "category": "laptop",
+    "price": 40000,
+    "brand": "Brand 5",
+    "image": "/static/images/laptop/laptop5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 26,
+    "name": "Laptop Model 6",
+    "category": "laptop",
+    "price": 43000,
+    "brand": "Brand 6",
+    "image": "/static/images/laptop/laptop6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 27,
+    "name": "Laptop Model 7",
+    "category": "laptop",
+    "price": 46000,
+    "brand": "Brand 7",
+    "image": "/static/images/laptop/laptop7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 28,
+    "name": "Laptop Model 8",
+    "category": "laptop",
+    "price": 49000,
+    "brand": "Brand 8",
+    "image": "/static/images/laptop/laptop8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 29,
+    "name": "Laptop Model 9",
+    "category": "laptop",
+    "price": 52000,
+    "brand": "Brand 9",
+    "image": "/static/images/laptop/laptop9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 30,
+    "name": "Laptop Model 10",
+    "category": "laptop",
+    "price": 55000,
+    "brand": "Brand 10",
+    "image": "/static/images/laptop/laptop10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  },
+  {
+    "id": 31,
+    "name": "Tshirt Model 1",
+    "category": "Tshirt",
+    "price": 500,
+    "brand": "Brand 1",
+    "image": "/static/images/Tshirt/Tshirt1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 32,
+    "name": "Tshirt Model 2",
+    "category": "Tshirt",
+    "price": 700,
+    "brand": "Brand 2",
+    "image": "/static/images/Tshirt/Tshirt2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 33,
+    "name": "Tshirt Model 3",
+    "category": "Tshirt",
+    "price": 900,
+    "brand": "Brand 3",
+    "image": "/static/images/Tshirt/Tshirt3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 34,
+    "name": "Tshirt Model 4",
+    "category": "Tshirt",
+    "price": 1100,
+    "brand": "Brand 4",
+    "image": "/static/images/Tshirt/Tshirt4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 35,
+    "name": "Tshirt Model 5",
+    "category": "Tshirt",
+    "price": 1300,
+    "brand": "Brand 5",
+    "image": "/static/images/Tshirt/Tshirt5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 36,
+    "name": "Tshirt Model 6",
+    "category": "Tshirt",
+    "price": 1500,
+    "brand": "Brand 6",
+    "image": "/static/images/Tshirt/Tshirt6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 37,
+    "name": "Tshirt Model 7",
+    "category": "Tshirt",
+    "price": 1700,
+    "brand": "Brand 7",
+    "image": "/static/images/Tshirt/Tshirt7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 38,
+    "name": "Tshirt Model 8",
+    "category": "Tshirt",
+    "price": 1900,
+    "brand": "Brand 8",
+    "image": "/static/images/Tshirt/Tshirt8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 39,
+    "name": "Tshirt Model 9",
+    "category": "Tshirt",
+    "price": 2100,
+    "brand": "Brand 9",
+    "image": "/static/images/Tshirt/Tshirt9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 40,
+    "name": "Tshirt Model 10",
+    "category": "Tshirt",
+    "price": 2300,
+    "brand": "Brand 10",
+    "image": "/static/images/Tshirt/Tshirt10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  },
+  {
+    "id": 41,
+    "name": "Tv Model 1",
+    "category": "tv",
+    "price": 14000,
+    "brand": "Brand 1",
+    "image": "/static/images/tv/tv1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 42,
+    "name": "Tv Model 2",
+    "category": "tv",
+    "price": 16000,
+    "brand": "Brand 2",
+    "image": "/static/images/tv/tv2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 43,
+    "name": "Tv Model 3",
+    "category": "tv",
+    "price": 18000,
+    "brand": "Brand 3",
+    "image": "/static/images/tv/tv3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 44,
+    "name": "Tv Model 4",
+    "category": "tv",
+    "price": 20000,
+    "brand": "Brand 4",
+    "image": "/static/images/tv/tv4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 45,
+    "name": "Tv Model 5",
+    "category": "tv",
+    "price": 22000,
+    "brand": "Brand 5",
+    "image": "/static/images/tv/tv5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 46,
+    "name": "Tv Model 6",
+    "category": "tv",
+    "price": 24000,
+    "brand": "Brand 6",
+    "image": "/static/images/tv/tv6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 47,
+    "name": "Tv Model 7",
+    "category": "tv",
+    "price": 26000,
+    "brand": "Brand 7",
+    "image": "/static/images/tv/tv7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 48,
+    "name": "Tv Model 8",
+    "category": "tv",
+    "price": 28000,
+    "brand": "Brand 8",
+    "image": "/static/images/tv/tv8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 49,
+    "name": "Tv Model 9",
+    "category": "tv",
+    "price": 30000,
+    "brand": "Brand 9",
+    "image": "/static/images/tv/tv9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 50,
+    "name": "Tv Model 10",
+    "category": "tv",
+    "price": 32000,
+    "brand": "Brand 10",
+    "image": "/static/images/tv/tv10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  },
+  {
+    "id": 51,
+    "name": "Watch Model 1",
+    "category": "watch",
+    "price": 500,
+    "brand": "Brand 1",
+    "image": "/static/images/watch/watch1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 52,
+    "name": "Watch Model 2",
+    "category": "watch",
+    "price": 700,
+    "brand": "Brand 2",
+    "image": "/static/images/watch/watch2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 53,
+    "name": "Watch Model 3",
+    "category": "watch",
+    "price": 900,
+    "brand": "Brand 3",
+    "image": "/static/images/watch/watch3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 54,
+    "name": "Watch Model 4",
+    "category": "watch",
+    "price": 1100,
+    "brand": "Brand 4",
+    "image": "/static/images/watch/watch4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 55,
+    "name": "Watch Model 5",
+    "category": "watch",
+    "price": 1300,
+    "brand": "Brand 5",
+    "image": "/static/images/watch/watch5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 56,
+    "name": "Watch Model 6",
+    "category": "watch",
+    "price": 1500,
+    "brand": "Brand 6",
+    "image": "/static/images/watch/watch6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 57,
+    "name": "Watch Model 7",
+    "category": "watch",
+    "price": 1700,
+    "brand": "Brand 7",
+    "image": "/static/images/watch/watch7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 58,
+    "name": "Watch Model 8",
+    "category": "watch",
+    "price": 1900,
+    "brand": "Brand 8",
+    "image": "/static/images/watch/watch8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 59,
+    "name": "Watch Model 9",
+    "category": "watch",
+    "price": 2100,
+    "brand": "Brand 9",
+    "image": "/static/images/watch/watch9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 60,
+    "name": "Watch Model 10",
+    "category": "watch",
+    "price": 2300,
+    "brand": "Brand 10",
+    "image": "/static/images/watch/watch10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  },
+  {
+    "id": 61,
+    "name": "yoga mat Model 1",
+    "category": "yoga mat",
+    "price": 500,
+    "brand": "Brand 1",
+    "image": "/static/images/yoga mat/yoga mat1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 62,
+    "name": "yoga mat Model 2",
+    "category": "yoga mat",
+    "price": 700,
+    "brand": "Brand 2",
+    "image": "/static/images/yoga mat/yoga mat2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 63,
+    "name": "yoga mat Model 3",
+    "category": "yoga mat",
+    "price": 900,
+    "brand": "Brand 3",
+    "image": "/static/images/yoga mat/yoga mat3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 64,
+    "name": "yoga mat Model 4",
+    "category": "yoga mat",
+    "price": 1100,
+    "brand": "Brand 4",
+    "image": "/static/images/yoga mat/yoga mat4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 65,
+    "name": "yoga mat Model 5",
+    "category": "yoga mat",
+    "price": 1300,
+    "brand": "Brand 5",
+    "image": "/static/images/yoga mat/yoga mat5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 66,
+    "name": "yoga mat Model 6",
+    "category": "yoga mat",
+    "price": 1500,
+    "brand": "Brand 6",
+    "image": "/static/images/yoga mat/yoga mat6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 67,
+    "name": "yoga mat Model 7",
+    "category": "yoga mat",
+    "price": 1700,
+    "brand": "Brand 7",
+    "image": "/static/images/yoga mat/yoga mat7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 68,
+    "name": "yoga mat Model 8",
+    "category": "yoga mat",
+    "price": 1900,
+    "brand": "Brand 8",
+    "image": "/static/images/yoga mat/yoga mat8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 69,
+    "name": "yoga mat Model 9",
+    "category": "yoga mat",
+    "price": 2100,
+    "brand": "Brand 9",
+    "image": "/static/images/yoga mat/yoga mat9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 70,
+    "name": "yoga mat Model 10",
+    "category": "yoga mat",
+    "price": 2300,
+    "brand": "Brand 10",
+    "image": "/static/images/yoga mat/yoga mat10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  },
+  {
+    "id": 71,
+    "name": "lunch box Model 1",
+    "category": "lunch box",
+    "price": 500,
+    "brand": "Brand 1",
+    "image": "/static/images/lunch box/lunch box1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 72,
+    "name": "lunch box Model 2",
+    "category": "lunch box",
+    "price": 700,
+    "brand": "Brand 2",
+    "image": "/static/images/lunch box/lunch box2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 73,
+    "name": "lunch box Model 3",
+    "category": "lunch box",
+    "price": 900,
+    "brand": "Brand 3",
+    "image": "/static/images/lunch box/lunch box3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 74,
+    "name": "lunch box Model 4",
+    "category": "lunch box",
+    "price": 1100,
+    "brand": "Brand 4",
+    "image": "/static/images/lunch box/lunch box4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 75,
+    "name": "lunch box Model 5",
+    "category": "lunch box",
+    "price": 1300,
+    "brand": "Brand 5",
+    "image": "/static/images/lunch box/lunch box5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 76,
+    "name": "lunch box Model 6",
+    "category": "lunch box",
+    "price": 1500,
+    "brand": "Brand 6",
+    "image": "/static/images/lunch box/lunch box6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 77,
+    "name": "lunch box Model 7",
+    "category": "lunch box",
+    "price": 1700,
+    "brand": "Brand 7",
+    "image": "/static/images/lunch box/lunch box7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 78,
+    "name": "lunch box Model 8",
+    "category": "lunch box",
+    "price": 1900,
+    "brand": "Brand 8",
+    "image": "/static/images/lunch box/lunch box8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 79,
+    "name": "lunch box Model 9",
+    "category": "lunch box",
+    "price": 2100,
+    "brand": "Brand 9",
+    "image": "/static/images/lunch box/lunch box9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 80,
+    "name": "lunch box Model 10",
+    "category": "lunch box",
+    "price": 2300,
+    "brand": "Brand 10",
+    "image": "/static/images/lunch box/lunch box10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  },
+  {
+    "id": 81,
+    "name": "blazer Model 1",
+    "category": "blazer",
+    "price": 500,
+    "brand": "Brand 1",
+    "image": "/static/images/blazer/blazer1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 82,
+    "name": "blazer Model 2",
+    "category": "blazer",
+    "price": 700,
+    "brand": "Brand 2",
+    "image": "/static/images/blazer/blazer2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 83,
+    "name": "blazer Model 3",
+    "category": "blazer",
+    "price": 900,
+    "brand": "Brand 3",
+    "image": "/static/images/blazer/blazer3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 84,
+    "name": "blazer Model 4",
+    "category": "blazer",
+    "price": 1100,
+    "brand": "Brand 4",
+    "image": "/static/images/blazer/blazer4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 85,
+    "name": "blazer Model 5",
+    "category": "blazer",
+    "price": 1300,
+    "brand": "Brand 5",
+    "image": "/static/images/blazer/blazer5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 86,
+    "name": "blazer Model 6",
+    "category": "blazer",
+    "price": 1500,
+    "brand": "Brand 6",
+    "image": "/static/images/blazer/blazer6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 87,
+    "name": "blazer Model 7",
+    "category": "blazer",
+    "price": 1700,
+    "brand": "Brand 7",
+    "image": "/static/images/blazer/blazer7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 88,
+    "name": "blazer Model 8",
+    "category": "blazer",
+    "price": 1900,
+    "brand": "Brand 8",
+    "image": "/static/images/blazer/blazer8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 89,
+    "name": "blazer Model 9",
+    "category": "blazer",
+    "price": 2100,
+    "brand": "Brand 9",
+    "image": "/static/images/blazer/blazer9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 90,
+    "name": "blazer Model 10",
+    "category": "blazer",
+    "price": 2300,
+    "brand": "Brand 10",
+    "image": "/static/images/blazer/blazer10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  },
+  {
+    "id": 91,
+    "name": "jacket Model 1",
+    "category": "jacket",
+    "price": 500,
+    "brand": "Brand 1",
+    "image": "/static/images/jacket/jacket1.png",
+    "specs": {
+      "rating": 3.7
+    }
+  },
+  {
+    "id": 92,
+    "name": "jacket Model 2",
+    "category": "jacket",
+    "price": 700,
+    "brand": "Brand 2",
+    "image": "/static/images/jacket/jacket2.png",
+    "specs": {
+      "rating": 3.8
+    }
+  },
+  {
+    "id": 93,
+    "name": "jacket Model 3",
+    "category": "jacket",
+    "price": 900,
+    "brand": "Brand 3",
+    "image": "/static/images/jacket/jacket3.png",
+    "specs": {
+      "rating": 3.9
+    }
+  },
+  {
+    "id": 94,
+    "name": "jacket Model 4",
+    "category": "jacket",
+    "price": 1100,
+    "brand": "Brand 4",
+    "image": "/static/images/jacket/jacket4.png",
+    "specs": {
+      "rating": 4.0
+    }
+  },
+  {
+    "id": 95,
+    "name": "jacket Model 5",
+    "category": "jacket",
+    "price": 1300,
+    "brand": "Brand 5",
+    "image": "/static/images/jacket/jacket5.png",
+    "specs": {
+      "rating": 4.1
+    }
+  },
+  {
+    "id": 96,
+    "name": "jacket Model 6",
+    "category": "jacket",
+    "price": 1500,
+    "brand": "Brand 6",
+    "image": "/static/images/jacket/jacket6.png",
+    "specs": {
+      "rating": 4.2
+    }
+  },
+  {
+    "id": 97,
+    "name": "jacket Model 7",
+    "category": "jacket",
+    "price": 1700,
+    "brand": "Brand 7",
+    "image": "/static/images/jacket/jacket7.png",
+    "specs": {
+      "rating": 4.3
+    }
+  },
+  {
+    "id": 98,
+    "name": "jacket Model 8",
+    "category": "jacket",
+    "price": 1900,
+    "brand": "Brand 8",
+    "image": "/static/images/jacket/jacket8.png",
+    "specs": {
+      "rating": 4.4
+    }
+  },
+  {
+    "id": 99,
+    "name": "jacket Model 9",
+    "category": "jacket",
+    "price": 2100,
+    "brand": "Brand 9",
+    "image": "/static/images/jacket/jacket9.png",
+    "specs": {
+      "rating": 4.5
+    }
+  },
+  {
+    "id": 100,
+    "name": "jacket Model 10",
+    "category": "jacket",
+    "price": 2300,
+    "brand": "Brand 10",
+    "image": "/static/images/jacket/jacket10.png",
+    "specs": {
+      "rating": 4.6
+    }
+  }
+  ,
+  {
+    "id": 101,
+    "name": "earbuds model 1",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds1.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 102,
+    "name": "earbuds model 2",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds2.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 103,
+    "name": "earbuds model 3",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds3.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 104,
+    "name": "earbuds model 4",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds4.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 105,
+    "name": "earbuds model 5",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds5.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 106,
+    "name": "earbuds model 6",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds6.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 107,
+    "name": "earbuds model 7",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds7.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 108,
+    "name": "earbuds model 8",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds8.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 109,
+    "name": "earbuds model 9",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds9.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 110,
+    "name": "earbuds model 10",
+    "category": "earbuds",
+    "price": 1200,
+    "brand": "SoundPro",
+    "image": "/static/images/earbuds/earbuds10.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 111,
+    "name": "mobile case model 1",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case1.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 112,
+    "name": "mobile case model 2",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case2.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 113,
+    "name": "mobile case model 3",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case3.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 114,
+    "name": "mobile case model 4",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case4.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 115,
+    "name": "mobile case model 5",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case5.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 116,
+    "name": "mobile case model 6",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case6.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 117,
+    "name": "mobile case model 7",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case7.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 118,
+    "name": "mobile case model 8",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case8.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 119,
+    "name": "mobile case model 9",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case9.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 120,
+    "name": "mobile case model 10",
+    "category": "mobile case",
+    "price": 399,
+    "brand": "CoverIt",
+    "image": "/static/images/mobile case/mobile case10.png",
+    "specs": { "rating": 4.0 }
+  },
+  
+  {
+    "id": 121,
+    "name": "Mouse Model 1",
+    "category": "mouse",
+    "price": 799,
+    "brand": "ClickEasy",
+    "image": "/static/images/mouse/mouse1.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 122,
+    "name": "Mouse Model 2",
+    "category": "mouse",
+    "price": 799,
+    "brand": "ClickEasy",
+    "image": "/static/images/mouse/mouse2.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 123,
+    "name": "Mouse Model 3",
+    "category": "mouse",
+    "price": 799,
+    "brand": "ClickEasy",
+    "image": "/static/images/mouse/mouse3.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 124,
+    "name": "Mouse Model 4",
+    "category": "mouse",
+    "price": 799,
+    "brand": "ClickEasy",
+    "image": "/static/images/mouse/mouse4.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 125,
+    "name": "Mouse Model 5",
+    "category": "mouse",
+    "price": 799,
+    "brand": "ClickEasy",
+    "image": "/static/images/mouse/mouse5.png",
+    "specs": { "rating": 4.1 }
+  },
+ 
+  {
+    "id": 131,
+    "name": "Keyboard model 1",
+    "category": "keyboard",
+    "price": 2499,
+    "brand": "KeyMaster",
+    "image": "/static/images/keyboard/keyboard1.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 132,
+    "name": "Keyboard model 2 ",
+    "category": "keyboard",
+    "price": 2499,
+    "brand": "KeyMaster",
+    "image": "/static/images/keyboard/keyboard2.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 133,
+    "name": "Keyboard model 3",
+    "category": "keyboard",
+    "price": 2499,
+    "brand": "KeyMaster",
+    "image": "/static/images/keyboard/keyboard3.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 134,
+    "name": "Keyboard model 4",
+    "category": "keyboard",
+    "price": 2499,
+    "brand": "KeyMaster",
+    "image": "/static/images/keyboard/keyboard4.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 135,
+    "name": "Keyboard model 5",
+    "category": "keyboard",
+    "price": 2499,
+    "brand": "KeyMaster",
+    "image": "/static/images/keyboard/keyboard5.png",
+    "specs": { "rating": 4.4 }
+  },
+
+  {
+    "id": 141,
+    "name": "Backpack model 1",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack1.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 142,
+    "name": "Backpack model 2",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack2.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 143,
+    "name": "Backpack model 3",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack3.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 144,
+    "name": "Backpack model 4",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack4.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 145,
+    "name": "Backpack model 5",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack5.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 146,
+    "name": "Backpack model 6",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack6.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 147,
+    "name": "Backpack model 7",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack7.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 148,
+    "name": "Backpack model 8",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack8.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 149,
+    "name": "Backpack model 9",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack9.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 150,
+    "name": "Backpack model 10",
+    "category": "backpack",
+    "price": 1599,
+    "brand": "backpackyur",
+    "image": "/static/images/backpack/backpack10.png",
+    "specs": { "rating": 4.3 }
+  },
+  {
+    "id": 151,
+    "name": "Socks model 1",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks1.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 152,
+    "name": "Socks model 2",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks2.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 153,
+    "name": "Socks model 3",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks3.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 154,
+    "name": "Socks model 4",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks4.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 155,
+    "name": "Socks model 5",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks5.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 156,
+    "name": "Socks model 6",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks6.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 157,
+    "name": "Socks model 7",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks7.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 158,
+    "name": "Socks model 8",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks8.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 159,
+    "name": "Socks model 9",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks9.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 160,
+    "name": "Socks model 10",
+    "category": "socks",
+    "price": 299,
+    "brand": "FeetEase",
+    "image": "/static/images/socks/socks10.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 161,
+    "name": "Shoe Polish model 1",
+    "category": "polish",
+    "price": 199,
+    "brand": "ShinePro",
+    "image": "/static/images/shoe polish/shoe polish1.png",
+    "specs": { "rating": 3.9 }
+  },
+  {
+    "id": 162,
+    "name": "Shoe Polish model 2",
+    "category": "polish",
+    "price": 199,
+    "brand": "ShinePro",
+    "image": "/static/images/shoe polish/shoe polish2.png",
+    "specs": { "rating": 3.9 }
+  },
+  {
+    "id": 163,
+    "name": "Shoe Polish model 3",
+    "category": "polish",
+    "price": 199,
+    "brand": "ShinePro",
+    "image": "/static/images/shoe polish/shoe polish3.png",
+    "specs": { "rating": 3.9 }
+  },
+  {
+    "id": 164,
+    "name": "Shoe Polish model 4",
+    "category": "polish",
+    "price": 199,
+    "brand": "ShinePro",
+    "image": "/static/images/shoe polish/shoe polish4.png",
+    "specs": { "rating": 3.9 }
+  },
+  {
+    "id": 165,
+    "name": "Shoe Polish model 5",
+    "category": "polish",
+    "price": 199,
+    "brand": "ShinePro",
+    "image": "/static/images/shoe polish/shoe polish5.png",
+    "specs": { "rating": 3.9 }
+  },
+  
+  {
+    "id": 171,
+    "name": "Sunglass model 1",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass1.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 172,
+    "name": "Sunglass model 2",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass2.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 173,
+    "name": "Sunglass model 3",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass3.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 174,
+    "name": "Sunglass model 4",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass4.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 175,
+    "name": "Sunglass model 5",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass5.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 176,
+    "name": "Sunglass model 6",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass6.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 177,
+    "name": "Sunglass model 7",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass7.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 178,
+    "name": "Sunglass model 8",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass8.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 179,
+    "name": "Sunglass model 9",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass9.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 180,
+    "name": "Sunglass model 10",
+    "category": "sunglass",
+    "price": 1299,
+    "brand": "SunGuard",
+    "image": "/static/images/sunglass/sunglass10.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 181,
+    "name": "Wallet model 1",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet1.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 182,
+    "name": "Wallet model 2",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet2.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 183,
+    "name": "Wallet model 3",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet3.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 184,
+    "name": "Wallet model 4",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet4.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 185,
+    "name": "Wallet model 5",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet5.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 186,
+    "name": "Wallet model 6",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet6.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 187,
+    "name": "Wallet model 7",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet7.png",
+    "specs": { "rating": 4.1 }
+  },  
+  {
+    "id": 188,
+    "name": "Wallet model 8",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet8.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 189,
+    "name": "Wallet model 9",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet9.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 190,
+    "name": "Wallet model 10",
+    "category": "wallet",
+    "price": 899,
+    "brand": "PocketLux",
+    "image": "/static/images/wallet/wallet10.png",
+    "specs": { "rating": 4.1 }
+  },
+  {
+    "id": 191,
+    "name": "Shorts model 1",
+    "category": "shorts",
+    "price": 699,
+    "brand": "MoveFit",
+    "image": "/static/images/shorts/shorts1.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 192,
+    "name": "Shorts model 2",
+    "category": "shorts",
+    "price": 699,
+    "brand": "MoveFit",
+    "image": "/static/images/shorts/shorts2.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 193,
+    "name": "Shorts model 3",
+    "category": "shorts",
+    "price": 699,
+    "brand": "MoveFit",
+    "image": "/static/images/shorts/shorts3.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 194,
+    "name": "Shorts model 4",
+    "category": "shorts",
+    "price": 699,
+    "brand": "MoveFit",
+    "image": "/static/images/shorts/shorts4.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 195,
+    "name": "Shorts model 5",
+    "category": "shorts",
+    "price": 699,
+    "brand": "MoveFit",
+    "image": "/static/images/shorts/shorts5.png",
+    "specs": { "rating": 4.0 }
+  },
+  
+  {
+    "id": 201,
+    "name": "Pants model 1",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants1.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 202,
+    "name": "Pants model 2",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants2.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 203,
+    "name": "Pants model 3",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants3.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 204,
+    "name": "Pants model 4",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants4.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 205,
+    "name": "Pants model 5",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants5.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 206,
+    "name": "Pants model 6",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants6.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 207,
+    "name": "Pants model 7",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants7.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 208,
+    "name": "Pants model 8",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants8.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 209,
+    "name": "Pants model 9",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants9.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 210,
+    "name": "Pants model 10",
+    "category": "pants",
+    "price": 1299,
+    "brand": "UrbanWear",
+    "image": "/static/images/pants/pants10.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 211,
+    "name": "Bottle model 1",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle1.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 212,
+    "name": "Bottle model 2",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle2.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 213,
+    "name": "Bottle model 3",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle3.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 214,
+    "name": "Bottle model 4",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle4.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 215,
+    "name": "Bottle model 5",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle5.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 216,
+    "name": "Bottle model 6",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle6.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 217,
+    "name": "Bottle model 7",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle7.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 218,
+    "name": "Bottle model 8",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle8.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 219,
+    "name": "Bottle model 9",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle9.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 220,
+    "name": "Bottle model 10",
+    "category": "bottle",
+    "price": 499,
+    "brand": "Hydra",
+    "image": "/static/images/bottle/bottle10.png",
+    "specs": { "rating": 4.4 }
+  },
+  {
+    "id": 221,
+    "name": "Trousers model 1",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers1.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 222,
+    "name": "Trousers model 2",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers2.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 223,
+    "name": "Trousers model 3",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers3.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 224,
+    "name": "Trousers model 4",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers4.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 225,
+    "name": "Trousers model 5",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers5.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 226,
+    "name": "Trousers model 6",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers6.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 227,
+    "name": "Trousers model 7",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers7.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 228,
+    "name": "Trousers model 8",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers8.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 229,
+    "name": "Trousers model 9",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers9.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 230,
+    "name": "Trousers model 10",
+    "category": "trousers",
+    "price": 1499,
+    "brand": "FormFit",
+    "image": "/static/images/trousers/trousers10.png",
+    "specs": { "rating": 4.2 }
+  },
+  {
+    "id": 231,
+    "name": "Coffee Mug model 1",
+    "category": "coffee mug",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/coffee mug/coffee mug1.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 232,
+    "name": "Coffee Mug model 2",
+    "category": "coffee mug",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/coffee mug/coffee mug2.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 233,
+    "name": "Coffee Mug model 3",
+    "category": "coffee mug",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/coffee mug/coffee mug3.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 234,
+    "name": "Coffee Mug model 4",
+    "category": "coffee mug",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/coffee mug/coffee mug4.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 235,
+    "name": "Coffee Mug model 5",
+    "category": "coffee mug",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/coffee mug/coffee mug5.png",
+    "specs": { "rating": 4.0 }
+  },
+
+  {
+    "id": 241,
+    "name": "DoubleTT model 1",
+    "category": "DoubleTT",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/DoubleTT/DoubleTT1.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 242,
+    "name": "DoubleTT model 2",
+    "category": "DoubleTT",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/DoubleTT/DoubleTT2.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 243,
+    "name": "DoubleTT model 3",
+    "category": "DoubleTT",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/DoubleTT/DoubleTT4.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 244,
+    "name": "DoubleTT model 4",
+    "category": "DoubleTT",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/DoubleTT/DoubleTT4.png",
+    "specs": { "rating": 4.0 }
+  },
+  {
+    "id": 245,
+    "name": "DoubleTT model 5",
+    "category": "DoubleTT",
+    "price": 349,
+    "brand": "Brews",
+    "image": "/static/images/DoubleTT/DoubleTT5.png",
+    "specs": { "rating": 4.0 }
+  }
+  
+
+
+]

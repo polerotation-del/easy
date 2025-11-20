@@ -1,0 +1,113 @@
+/* Footer styles - Flipkart-like dark footer */
+.footer {
+  background: #111318;
+  color: #d7d7d7;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+.footer-top {
+  padding: 38px 0 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.footer-grid .col h4 {
+  font-size: 12px;
+  color: #bdbdbd;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+}
+
+.footer-grid .col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-grid .col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-grid .col a {
+  color: #d7d7d7;
+  text-decoration: none;
+}
+
+.footer-grid .col a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer-grid .contact address {
+  font-style: normal;
+  color: #bfbfbf;
+  line-height: 1.5;
+}
+
+.footer-grid .social a {
+  display: inline-block;
+  margin-right: 8px;
+  color: #d7d7d7;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-bottom {
+  padding: 14px 0;
+}
+
+.footer-bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.footer-bottom .left-actions a {
+  color: #d7d7d7;
+  text-decoration: none;
+  margin-right: 18px;
+  font-size: 13px;
+}
+
+.footer-bottom .left-actions a:hover {
+  color: white;
+}
+
+.center-copy {
+  color: #bdbdbd;
+  font-size: 13px;
+}
+
+.payments {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.pay-pill {
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+@media (max-width: 980px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-bottom-row { flex-direction: column; gap: 8px; align-items: flex-start; }
+}
+
+@media (max-width: 520px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
